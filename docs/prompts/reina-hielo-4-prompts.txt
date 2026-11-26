@@ -1,0 +1,169 @@
+PROMPTS DE CADA PARTE DE «SE LES ENFRÍAN LOS PIES» (@soydiegoosorio)
+CÓMO USARLOS: pégale este archivo a Claude Code (con Higgsfield conectado) y dile "haz este video con mi clon".
+Image 1 = tu ficha con el vestuario de príncipe (Claude la crea con GPT Image 2.6) · Image 2 = una foto de tu cara ·
+Image 3 = la ficha de la reina · Image 4 = la ficha de la amiga.
+En las PARTES 1, 2 y 3 no sales tú: adjunta igual las 4 imágenes; el texto de esas partes ya avisa que las tuyas
+no se usan ahí.
+Seedance 2.5 en Higgsfield: 9:16, 480p, con audio, una generación por parte. Cada parte = BLOQUE BASE + su texto.
+Cambia [YOUR LOOK], [YOUR BUILD] y [YOUR NAME] por tus datos.
+Duraciones: 12, 11, 17, 10, 11 y 11 segundos. Al final se pasa todo a 1080p con el mejorador de Higgsfield.
+Costo de todo el video: 6,08 dólares en créditos, contando las partes que repetí y el paso a 1080p.
+Es un video HABLADO: cada frase va con sus segundos («LINE (1.9s–2.7s) …») para que la boca cuadre. Revisa cada parte
+con una transcripción (que estén todas las frases) y mira los labios: si una frase no cuadra, rehaz solo esa toma
+en una parte corta de 5 segundos.
+Las partes están escritas como comedia de televisión familiar a propósito: así el filtro de Higgsfield no las rechaza.
+Los personajes son inventados: las fichas piden que no se parezcan a los de ninguna película.
+
+==============================================================================
+TU FICHA DE PRÍNCIPE (GPT Image 2.6, 16:9, con 3 fotos tuyas)
+==============================================================================
+
+SUBJECT: A premium three-panel character reference sheet of one man in an original charming-prince costume, 16:9 overall, shot like an official costume-department reference photo for a major live-action comedy. Real high-resolution photography of a real person in a real, practical, hand-made costume: completely photorealistic, not illustration, not CGI.
+
+HIS FACE: EXACTLY the man of your photos (images 1, 2 and 3: the same person): his exact face, identity, age and features; [YOUR LOOK: glasses or not, hair, beard]; a charming, confident, slightly roguish half smile. Take only his face, hair, identity and build from the photos, not their clothes or background.
+
+SKIN REALISM: real, untouched adult skin with visible pores, natural tone, fine lines; no makeup, no filters, no beauty smoothing; never plastic or airbrushed.
+
+HIS BUILD: [YOUR BUILD: height and build]; head and face naturally sized. A relaxed, confident stance.
+
+THE COSTUME (identical in every panel), real fabrics:
+- A long, tailored frock jacket of very dark MIDNIGHT-NAVY VELVET that reaches mid-thigh, worn OPEN, with rich GOLD floral embroidery running down both front edges and around the cuffs, and a row of small gold buttons; a stand-up collar.
+- Under it, a loose white linen shirt with long sleeves, the collar open at the neck (two buttons undone), no tie.
+- A black leather belt with a plain buckle; slim black trousers; polished black leather boots.
+- NO crown, NO hat, NO cape, NO sword, NO gloves: his head is uncovered. No letters or logos anywhere.
+
+KEY RULES: one man, the same face, build and costume in all three panels. Tack-sharp: eyes, velvet pile and gold embroidery crisply resolved. True, natural skin tone.
+
+LAYOUT (exactly this structure): three EQUAL-WIDTH vertical panels side by side, separated by very thin, faint light-grey dividing lines, the same seamless neutral mid-grey background through all three.
+- PANEL 1 (left): full body, straight-on FRONT view, standing centred and upright, feet about shoulder-width apart, arms relaxed at his sides. The top of his head about 6% below the top edge; his feet about 4% above the bottom edge, with a soft contact shadow. Eyes to the camera.
+- PANEL 2 (centre): full body, straight-on BACK view: the same height, position and scale, as if he simply turned around.
+- PANEL 3 (right): a tight CHEST-UP portrait, straight on: his head and shoulders filling the panel, cut at mid-chest, the open white collar and the gold embroidery visible. The sharpest panel.
+
+COLOUR AND LIGHT: daylight-balanced studio light, neutral white balance, true-to-life colour; a large, soft key light from the front and slightly above; one seamless NEUTRAL mid-grey studio paper sweep.
+
+BANS: No crown, no hat, no cape, no weapon. No resemblance to any existing film, TV, comic, cartoon or game character. No glowing effects, no CGI. Panel 2 is a BACK view, not a profile. No cropped head or feet in Panels 1 and 2. No text, no letters, no logos.
+
+==============================================================================
+FICHA DE LA REINA (GPT Image 2.6, 16:9)
+==============================================================================
+
+A premium three-panel character reference sheet of one woman, an ice queen, 16:9 overall, shot like an official costume-department reference photo for a major live-action fantasy film. Real high-resolution photography of a real person in a real, hand-made gown: completely photorealistic, not illustration, not CGI.
+
+HER FACE AND HAIR (identical in every panel): a beautiful woman of about twenty-five with a soft round face, fair porcelain skin with a light natural blush, big blue eyes, full pink lips and a knowing, mischievous little smile. Very light PLATINUM-BLONDE hair, soft and wavy, swept back from the forehead with volume and gathered into one thick, loose braid that falls over her left shoulder, with a few loose wavy strands framing her face. On top of her head, a small delicate SILVER TIARA with tiny clear crystals.
+
+HER GOWN (identical in every panel): a long PALE ICE-BLUE gown completely covered in tiny shimmering sequins and crystals, with a fitted bodice, a modest square neckline that sits high on the chest, long sheer ice-blue sleeves sparkling with crystals down to the wrists, and a full, floor-length skirt of layered tulle that glitters like frost. No cape. Her shoulders, chest and arms are covered.
+
+REALISM: real skin with fine texture, real hair, real fabric and real sequins catching the light. Elegant and regal, with the confident look of a queen who always gets her way.
+
+LAYOUT (exactly this structure): three EQUAL-WIDTH vertical panels side by side, separated by very thin, faint light-grey dividing lines, the same seamless neutral mid-grey background through all three.
+- PANEL 1 (left): full body, straight-on FRONT view, standing upright, hands relaxed in front of her skirt; head near the top edge, the hem of the skirt near the bottom edge.
+- PANEL 2 (centre): full body, straight-on BACK view: the braid, the back of the gown and the skirt.
+- PANEL 3 (right): a tight CHEST-UP portrait, straight on: her face, tiara, braid and the neckline of the gown. The sharpest panel.
+
+COLOUR AND LIGHT: daylight-balanced studio light, neutral white balance, a large soft key light from the front; one seamless NEUTRAL mid-grey studio paper sweep.
+
+BANS: No cape, no gloves, no wand, no snowflake logos. No low neckline, no bare shoulders. No glowing magic effects, no CGI, no cartoon look. No text, no letters, no logos.
+
+==============================================================================
+FICHA DE LA AMIGA (GPT Image 2.6, 16:9)
+==============================================================================
+
+A character reference sheet for a glossy live-action TV comedy, horizontal 16:9, photorealistic, three views of THE SAME young woman side by side on a plain neutral mid-grey seamless studio background, separated by thin white lines: LEFT, full body from the front, standing straight, arms relaxed; CENTRE, full body from behind; RIGHT, a close-up portrait of her face and shoulders, looking at the camera with a sweet, bright, slightly mischievous smile. An invented person, an actress of about twenty-three: a soft, round, youthful face, very fair porcelain skin with real skin texture, naturally rosy cheeks, big dark brown eyes, dark defined eyebrows, bright classic red lipstick. HAIR: a modern, sleek, glossy jet-black bob cut to the chin, smooth and almost straight, with a side part and the ends turned softly inwards towards the jaw, held back by a thin shiny RED satin headband. OUTFIT (modern, everyday clothes): a fitted NAVY-BLUE fine-knit cardigan with long sleeves, buttoned up; under it a white cotton blouse with a pointed collar and a soft white neck tie that hangs in two short tails over the cardigan; a wide plain RED fabric waistband at the natural waist; a flared BUTTER-YELLOW cotton midi skirt that ends below the knee; bare legs; simple tan leather ballet flats. Modest: neck, shoulders, chest and arms fully covered. Soft even studio light, sharp focus, real hair, real fabric, natural proportions, five fingers on each hand. An invented person: no resemblance to any existing film, TV, cartoon or game character. No text, no logos, no props, no jewellery.
+
+==============================================================================
+BLOQUE BASE (va arriba de CADA parte)
+==============================================================================
+
+A scene from a glossy, funny multi-camera TV sitcom filmed on a cosy apartment living-room set in front of a live studio audience: warm, bright stage lighting, three people with perfect comic timing. Photorealistic live-action footage of real people on a real set, vertical 9:16. Light-hearted, wholesome family comedy suitable for all ages: nobody is ever hurt.
+
+THE SET (the same in every part): a cosy living room with pale blue walls; a cream sofa with cushions that faces the camera; a rectangular wooden coffee table with magazines and mugs in front of it; behind the sofa a big arched window with the city skyline at dusk, floral curtains and string lights; a bookshelf; a small side table with a red rose under a glass dome; the front door on the right (blue on the inside, with a brass handle). Every shot fills the whole vertical frame: no black bars, no borders. Follow the shots, the hard cuts and the timing of each part exactly. Do not add, remove or reorder shots. Do not invent actions, people or props.
+
+THE THREE CHARACTERS (identical in every shot and in every part):
+1) THE PRINCE is EXACTLY the man of IMAGE 1 (his costume reference sheet) with the face of IMAGE 2. FACE (exactly image 2): his exact face and identity; [YOUR LOOK: glasses or not, hair, beard]; real skin with visible pores. COSTUME (exactly image 1): a long dark midnight-navy VELVET frock jacket with rich gold floral embroidery down the front edges and on the cuffs, worn open; a loose white linen shirt open at the neck; black belt, slim black trousers, black boots. BODY: [YOUR BUILD], natural proportions, head naturally sized. He is a smooth charmer who has just been caught: his comedy comes from his face.
+2) THE QUEEN is EXACTLY the woman of IMAGE 3: about twenty-five, a soft round face, fair skin, big blue eyes, very light platinum-blonde wavy hair in one thick loose braid over her left shoulder, a small silver tiara, a long pale ice-blue gown covered in tiny shimmering sequins with a modest square neckline high on the chest and long sheer sparkling sleeves. Her shoulders, chest and arms are always covered. Dry, calm, ironic. She has ice magic: with a small flick of her hand she makes clean, harmless ice appear.
+3) THE FRIEND is EXACTLY the woman of IMAGE 4: about twenty-three, a soft round face, fair skin, big dark brown eyes, red lipstick, a sleek glossy jet-black chin-length bob with a thin red satin headband, a navy-blue cardigan over a white collar with a soft white neck tie, a wide red waistband and a butter-yellow midi skirt. Bubbly, sweet, expressive.
+4) THE LANGUAGE: everybody speaks natural, clear LATIN AMERICAN SPANISH (neutral accent). The exact lines and their timing are listed in each part: each character says ONLY those words, with perfect lip sync, and nobody says anything else. A character's voice is never heard while her or his mouth is closed. THE FRIEND has a bright, sweet, bubbly young woman's voice. THE QUEEN has a calm, slightly lower, dry and ironic woman's voice. THE PRINCE has a warm, deep, smooth man's voice.
+
+FACES AND HANDS: the three faces stay identical to their reference images in every shot, including close-ups; faces never warp or morph; five fingers on every hand; mugs and props keep their size.
+
+NO TEXT ON SCREEN: no subtitles, no captions, no letters, no logos, no watermarks anywhere in the picture.
+
+SOUND: the clean dialogue of the scene, the natural sounds of the room (footsteps, a mug, fabric, a door), and the warm laughter and reactions of a live sitcom studio audience right after each punchline. NO MUSIC.
+
+==============================================================================
+PARTE 1 · LA NOTICIA (12 s, sin ti)
+==============================================================================
+
+=== THIS PART OF THE EPISODE (0.0s–12.0s): THE NEWS ===
+EIGHT SHOTS with hard cuts at 1.8s, 3.6s, 4.5s, 6.1s, 7.1s, 8.7s and 11.5s. THE PRINCE does not appear in this part (image 1 and image 2 are not used here).
+- 0.0s–1.8s: wide shot of the whole living room: THE QUEEN sits on the sofa on the left with a dark blue mug; the front door at the back opens and THE FRIEND walks in, beaming. LINE (0.8s–1.6s) THE FRIEND: «¡Hola, amiga!»
+- 1.8s–3.6s: medium close-up of THE FRIEND just inside the door, both hands pressed to her cheeks, bursting with excitement, a little bounce. LINE (2.1s–3.2s) THE FRIEND: «¡Adivina qué!»
+- 3.6s–4.5s: medium close-up of THE QUEEN on the sofa, mug in both hands, relaxed, an amused smile. LINE (3.7s–4.3s) THE QUEEN: «Cuéntame.»
+- 4.5s–6.1s: two-shot of the sofa from the front: THE FRIEND skips over and drops onto the sofa beside THE QUEEN, on the right, her yellow skirt swirling. LINE (5.0s–6.0s) THE FRIEND: «Estoy saliendo con alguien.»
+- 6.1s–7.1s: medium close-up of THE QUEEN turning to her, eyebrows up, honestly surprised. LINE (6.3s–6.9s) THE QUEEN: «¿En serio?»
+- 7.1s–8.7s: medium close-up of THE FRIEND (the queen's shoulder in the foreground): her smile drops into a mock-offended frown, then a nervous little laugh. LINE (7.4s–8.5s) THE FRIEND: «¿Cómo que en serio?»
+- 8.7s–11.5s: medium close-up of THE QUEEN, the mug near her lips, wincing apologetically. LINE (9.0s–11.3s) THE QUEEN: «Es que la otra noche andabas como con siete tipos.»
+- 11.5s–12.0s: medium close-up of THE FRIEND, jaw dropped, shocked, speechless. The audience laughs.
+
+==============================================================================
+PARTE 2 · SOLO AMIGOS (11 s, sin ti)
+==============================================================================
+
+=== THIS PART OF THE EPISODE (0.0s–11.0s): JUST FRIENDS ===
+FOUR SHOTS with hard cuts at 3.3s, 6.8s and 8.3s. THE PRINCE does not appear in this part (image 1 and image 2 are not used here).
+- 0.0s–3.3s: medium close-up of THE FRIEND on the sofa (the queen's shoulder and mug in the foreground): jaw dropped, shocked, speechless, eyes wide (0.0s–1.8s) while the audience laughs; then she recovers, shakes her head and explains with both palms out. LINE (2.0s–3.1s) THE FRIEND: «Eran solo amigos.»
+- 3.3s–6.8s: medium close-up of THE QUEEN with her mug, nodding slowly, not convinced. LINE (3.4s–4.1s) THE QUEEN: «Ah, bueno.» Then, with a tiny shrug, LINE (4.3s–6.6s) THE QUEEN: «La verdad, sí me parecieron un poco bajitos para ti.» She hides behind her mug.
+- 6.8s–8.3s: two-shot of the sofa: THE QUEEN takes a long sip, eyes over the rim of the mug; THE FRIEND stares at her. Nobody speaks. The audience laughs loudly.
+- 8.3s–11.0s: a very wide shot of the whole living-room set. THE FRIEND, sitting upright with her hands on her knees, changes the subject, proud. LINE (9.0s–10.2s) THE FRIEND: «En fin... es un príncipe.»
+
+==============================================================================
+PARTE 3 · MI COPITO DE NIEVE (17 s, sin ti)
+==============================================================================
+
+=== THIS PART OF THE EPISODE (0.0s–17.0s): THE SAME NICKNAME ===
+Two friends chatting on a sofa in a wholesome family sitcom. NINE SHOTS with hard cuts at 2.5s, 5.0s, 7.0s, 9.6s, 11.3s, 13.5s, 15.2s and 16.8s. The whole part happens on the same sofa in the same living room: the same cream sofa, same rectangular wooden coffee table, same big window with the city skyline at dusk. THE PRINCE does not appear in this part (image 1 and image 2 are not used here).
+- 0.0s–2.5s: medium close-up of THE QUEEN (the back of the friend's head in the foreground), turning to her, happily surprised. LINE (0.2s–2.2s) THE QUEEN: «¡No puede ser! Yo también salgo con un príncipe.»
+- 2.5s–5.0s: medium close-up of THE FRIEND: she looks up at the ceiling with a big happy sigh, like a teenager in a family sitcom. LINE (2.9s–4.8s) THE FRIEND: «Me dice mi copito de nieve.»
+- 5.0s–7.0s: medium close-up of THE QUEEN: a slow sideways look at her friend, her smile fading into a puzzled frown. LINE (6.0s–6.9s) THE QUEEN: «El mío también.»
+- 7.0s–9.6s: two-shot of the sofa: the two friends turn and look at each other, puzzled, perfectly still. Nobody speaks. The audience laughs.
+- 9.6s–11.3s: medium close-up of THE FRIEND: she frowns, thinking, then waves one hand and laughs it off. LINE (10.0s–11.2s) THE FRIEND: «Los hombres son tan poco originales.» LIP SYNC MATTERS HERE: her mouth is clearly visible and articulates every syllable of the whole sentence, and only closes into a smile after the last word; her voice is never heard while her mouth is closed.
+- 11.3s–13.5s: two-shot of the sofa: both friends laugh together, relieved; THE FRIEND giggles with her hands in her lap. No words.
+- 13.5s–15.2s: medium close-up of THE FRIEND, leaning towards the queen, bubbling with excitement. LINE (13.7s–15.1s) THE FRIEND: «De hecho, ya viene para acá.»
+- 15.2s–16.8s: two-shot of the sofa: THE QUEEN sips from a pink mug; THE FRIEND springs up from the sofa and hurries away towards the front door. No words.
+- 16.8s–17.0s: THE FRIEND reaching the front door. No words.
+
+==============================================================================
+PARTE 4 · LLEGA EL PRÍNCIPE (10 s)
+==============================================================================
+
+=== THIS PART OF THE EPISODE (0.0s–10.0s): THE PRINCE ARRIVES ===
+SIX SHOTS with hard cuts at 0.7s, 2.8s, 4.6s, 6.6s and 8.5s.
+- 0.0s–0.7s: two-shot on the sofa: THE QUEEN on the left holds her pink mug; THE FRIEND, on the right, springs up from the sofa, excited, and hurries away towards the front door.
+- 0.7s–2.8s: by the front door: THE FRIEND reaches for the brass handle and pulls the door open; THE PRINCE is standing in the doorway. She greets him brightly. LINE (1.9s–2.7s) THE FRIEND: «¡Hola, [YOUR NAME]!»
+- 2.8s–4.6s: medium shot of THE PRINCE in the doorway, the dim hallway behind him: a slow, charming, self-assured smile, head slightly tilted, looking down at her. LINE (3.3s–4.3s) THE PRINCE: «Hola, preciosa.»
+- 4.6s–6.6s: wide shot of the whole living room: THE FRIEND and THE PRINCE walk in from the door on the right; THE QUEEN sits on the sofa on the left with her mug. He sees THE QUEEN and stops: his smile freezes. Nobody speaks. The audience goes "oooh".
+- 6.6s–8.5s: medium close-up of THE QUEEN on the sofa, holding her pink mug with both hands, eyes narrowed, a slow, dangerous little smile. LINE (7.0s–8.2s) THE QUEEN, with a pause in the middle: «Hola... [YOUR NAME].»
+- 8.5s–10.0s: two-shot by the door: THE FRIEND on the left looks up at THE PRINCE, delighted and surprised; THE PRINCE on the right stands stiff, eyes wide, staring towards THE QUEEN, and swallows. LINE (8.6s–9.8s) THE FRIEND: «¡Ay! ¿Ustedes se conocen?» The audience laughs.
+
+==============================================================================
+PARTE 5 · PILLADO Y CONGELADO (11 s)
+==============================================================================
+
+=== THIS PART OF THE EPISODE (0.0s–11.0s): CAUGHT ===
+SIX SHOTS with hard cuts at 0.5s, 4.5s, 6.9s, 8.4s and 9.3s.
+- 0.0s–0.5s: two-shot by the front door: THE FRIEND on the left looks up at THE PRINCE; he stands stiff, eyes wide. No words.
+- 0.5s–4.5s: medium close-up of THE QUEEN on the sofa with her pink mug, perfectly calm. LINE (0.7s–1.4s) THE QUEEN: «Nos conocemos.» She takes a small sip. LINE (1.9s–4.3s) THE QUEEN: «Qué curioso: hace dos días te llamabas Carlos.» She sips again, looking at him over the rim.
+- 4.5s–6.9s: medium close-up of THE PRINCE in front of the door: caught. His mouth opens and closes without a word, his eyes dart left and right, a nervous swallow, a forced little smile. No words. The audience roars with laughter.
+- 6.9s–8.4s: medium shot of THE PRINCE beside the door, edging backwards, one hand feeling for the door. LINE (7.0s–8.3s) THE PRINCE: «Señoritas... creo que mejor me voy.»
+- 8.4s–9.3s: medium close-up of THE QUEEN, lowering her mug, cool and amused. LINE (8.5s–9.2s) THE QUEEN: «No lo creo.»
+- 9.3s–11.0s: wide shot of the whole living room: THE PRINCE dashes for the door on the right; THE QUEEN, still seated on the sofa, flicks one hand towards him (9.5s); with a sharp crackle of magic he is instantly enclosed, standing in mid-stride, inside a tall, clear, sparkling block of ice beside the door (9.7s), like a man in a glass display case, perfectly fine, eyes wide and blinking. THE FRIEND stands next to the block. Hold on the frozen prince. The audience gasps and laughs.
+
+==============================================================================
+PARTE 6 · LA MESA NUEVA (11 s; encima va tu voz en off)
+==============================================================================
+
+=== THIS PART OF THE EPISODE (0.0s–11.0s): THE NEW TABLE ===
+ONE CONTINUOUS SHOT, no cuts: it starts as a two-shot and pulls back to a wide shot. IMPORTANT: in this part there is NO wooden coffee table anywhere: the coffee table has been replaced by a long, low block of clear ice. THE PRINCE is inside the block from the first frame to the last, like a man in a glass display case, perfectly fine.
+- 0.0s–5.0s: two-shot: THE QUEEN (left) and THE FRIEND (right) sit side by side on the sofa, leaning forward, looking down at the block of ice in front of them, delighted. Along the very bottom edge of the frame we only see the flat, glassy, frosted TOP of the ice block (clear ice, never wood). THE QUEEN holds a floral mug. LINE (0.2s–1.8s) THE FRIEND: «Me encanta tu mesa nueva.» LINE (2.0s–4.8s) THE QUEEN, slowly and clearly: «A mí también. Es una pieza única.» THE QUEEN puts her mug down on top of the ice.
+- 5.0s–7.0s: the camera pulls back and tilts down and reveals the whole block: a long, low, clear block of ice the size of a coffee table standing on the rug in front of the sofa, with THE PRINCE frozen inside it, lying on his side along the block, his face towards the camera with a comically surprised expression, his velvet jacket with gold embroidery and his boots visible through the ice.
+- 7.0s–11.0s: hold the wide shot of the living room: the two women sit on the sofa admiring their new table, the mug resting on top of the ice block with THE PRINCE inside. Nobody speaks. The audience laughs and applauds.
