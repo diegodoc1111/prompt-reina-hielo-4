@@ -1,13 +1,15 @@
 PROMPTS DE CADA PARTE DE «SE LES ENFRÍAN LOS PIES» (@soydiegoosorio)
 CÓMO USARLOS: pégale este archivo a Claude Code (con Higgsfield conectado) y dile "haz este video con mi clon".
-Image 1 = tu ficha con el vestuario de príncipe (Claude la crea con GPT Image 2.6) · Image 2 = una foto de tu cara ·
+PARTES 1 a 6: Image 1 = tu ficha con el vestuario de príncipe (Claude la crea con GPT Image 2.6) · Image 2 = una foto de tu cara ·
 Image 3 = la ficha de la reina · Image 4 = la ficha de la amiga.
 En las PARTES 1, 2 y 3 no sales tú: adjunta igual las 4 imágenes; el texto de esas partes ya avisa que las tuyas
 no se usan ahí.
+PARTES 7, 8 y 9 (la parte de IA): llevan sus propias imágenes, voces y bloque base; están explicadas más abajo.
 Seedance 2.5 en Higgsfield: 9:16, 480p, con audio, una generación por parte. Cada parte = BLOQUE BASE + su texto.
 Cambia [YOUR LOOK], [YOUR BUILD] y [YOUR NAME] por tus datos.
-Duraciones: 12, 11, 17, 10, 11 y 11 segundos. Al final se pasa todo a 1080p con el mejorador de Higgsfield.
-Costo del video que publiqué (2 minutos: estas 6 partes más una parte extra de diálogo hecha igual): 10,96 dólares en créditos, contando las partes que repetí y el paso a 1080p.
+Duraciones: 12, 11, 17, 10, 11 y 11 segundos; las de la parte de IA (partes 7, 8 y 9): 18, 20 y 20. Al final se pasa
+todo a 1080p con el mejorador de Higgsfield.
+Costo de todo el video (2 minutos): 10,96 dólares en créditos, contando las partes que repetí y el paso a 1080p.
 Es un video HABLADO: cada frase va con sus segundos («LINE (1.9s–2.7s) …») para que la boca cuadre. Revisa cada parte
 con una transcripción (que estén todas las frases) y mira los labios: si una frase no cuadra, rehaz solo esa toma
 en una parte corta de 5 segundos.
@@ -71,7 +73,7 @@ FICHA DE LA AMIGA (GPT Image 2.6, 16:9)
 A character reference sheet for a glossy live-action TV comedy, horizontal 16:9, photorealistic, three views of THE SAME young woman side by side on a plain neutral mid-grey seamless studio background, separated by thin white lines: LEFT, full body from the front, standing straight, arms relaxed; CENTRE, full body from behind; RIGHT, a close-up portrait of her face and shoulders, looking at the camera with a sweet, bright, slightly mischievous smile. An invented person, an actress of about twenty-three: a soft, round, youthful face, very fair porcelain skin with real skin texture, naturally rosy cheeks, big dark brown eyes, dark defined eyebrows, bright classic red lipstick. HAIR: a modern, sleek, glossy jet-black bob cut to the chin, smooth and almost straight, with a side part and the ends turned softly inwards towards the jaw, held back by a thin shiny RED satin headband. OUTFIT (modern, everyday clothes): a fitted NAVY-BLUE fine-knit cardigan with long sleeves, buttoned up; under it a white cotton blouse with a pointed collar and a soft white neck tie that hangs in two short tails over the cardigan; a wide plain RED fabric waistband at the natural waist; a flared BUTTER-YELLOW cotton midi skirt that ends below the knee; bare legs; simple tan leather ballet flats. Modest: neck, shoulders, chest and arms fully covered. Soft even studio light, sharp focus, real hair, real fabric, natural proportions, five fingers on each hand. An invented person: no resemblance to any existing film, TV, cartoon or game character. No text, no logos, no props, no jewellery.
 
 ==============================================================================
-BLOQUE BASE (va arriba de CADA parte)
+BLOQUE BASE (va arriba de las partes 1 a 6)
 ==============================================================================
 
 A scene from a glossy, funny multi-camera TV sitcom filmed on a cosy apartment living-room set in front of a live studio audience: warm, bright stage lighting, three people with perfect comic timing. Photorealistic live-action footage of real people on a real set, vertical 9:16. Light-hearted, wholesome family comedy suitable for all ages: nobody is ever hurt.
@@ -167,3 +169,87 @@ ONE CONTINUOUS SHOT, no cuts: it starts as a two-shot and pulls back to a wide s
 - 0.0s–5.0s: two-shot: THE QUEEN (left) and THE FRIEND (right) sit side by side on the sofa, leaning forward, looking down at the block of ice in front of them, delighted. Along the very bottom edge of the frame we only see the flat, glassy, frosted TOP of the ice block (clear ice, never wood). THE QUEEN holds a floral mug. LINE (0.2s–1.8s) THE FRIEND: «Me encanta tu mesa nueva.» LINE (2.0s–4.8s) THE QUEEN, slowly and clearly: «A mí también. Es una pieza única.» THE QUEEN puts her mug down on top of the ice.
 - 5.0s–7.0s: the camera pulls back and tilts down and reveals the whole block: a long, low, clear block of ice the size of a coffee table standing on the rug in front of the sofa, with THE PRINCE frozen inside it, lying on his side along the block, his face towards the camera with a comically surprised expression, his velvet jacket with gold embroidery and his boots visible through the ice.
 - 7.0s–11.0s: hold the wide shot of the living room: the two women sit on the sofa admiring their new table, the mug resting on top of the ice block with THE PRINCE inside. Nobody speaks. The audience laughs and applauds.
+
+==============================================================================
+LA PARTE DE IA (PARTES 7, 8 y 9): se hace al final, con el resto del video ya generado
+==============================================================================
+
+En el montaje va DENTRO de la parte 5: después de «hace dos días te llamabas Carlos» y antes de «Señoritas... creo
+que mejor me voy».
+No lleva segundos por frase: aquí Seedance reparte las tomas. Para que salgan las MISMAS caras, la misma sala y las
+MISMAS voces, se le pasan cuadros y pedazos de voz sacados de las partes que ya hiciste:
+Image 1 = una foto de tu cara · Image 2 = tu ficha de príncipe · Image 3 = una tira con 3 cuadros tuyos del video ·
+Image 4 = una tira con 3 cuadros de la reina · Image 5 = una tira con 3 cuadros de la amiga ·
+Image 6 = un cuadro abierto de la sala donde se vean los tres · Image 7 = un cuadro de la amiga y tú junto a la puerta.
+Imagen de inicio (start image) de la parte 7 = el último cuadro de la toma anterior: tú, pillado, en la puerta.
+Audio 1, 2 y 3 = de 3 a 7 segundos de la voz de cada personaje (tú, la reina, la amiga), cortados de las partes ya hechas.
+Seedance 2.5 en Higgsfield, con referencias (omni reference): 9:16, 480p, con audio. Cada parte = BLOQUE BASE DE LA
+PARTE DE IA + su texto.
+«ía» e «ías» van escritas así a propósito: es la forma de que diga «IA» en español.
+Si una palabra sale mal dicha, rehaz solo esa frase con la palabra partida por un guion y pídele que la diga como una
+sola palabra, sin pausa (a mí me pasó con «taladrar»: la escribí «tala-drar»).
+
+==============================================================================
+BLOQUE BASE DE LA PARTE DE IA (va arriba de las partes 7, 8 y 9)
+==============================================================================
+
+A scene from a glossy, funny multi-camera TV sitcom filmed on a cosy apartment living-room set in front of a live studio audience: warm, bright, even stage lighting, three people with perfect comic timing. Photorealistic live-action footage of real people on a real set, vertical 9:16, the picture fills the whole frame. Light-hearted, wholesome family comedy suitable for all ages.
+
+THIS IS A NEW SCENE OF AN EPISODE THAT IS ALREADY FILMED. The images are stills taken from that episode: the three people, their clothes, the room and the positions must look exactly the same as in the stills, as if this scene had been filmed the same day with the same cameras.
+
+ONE SINGLE LOCATION IN EVERY SHOT (exactly the room of IMAGE 6): blue-grey walls, a tall arched window with the city skyline at dusk, floral curtains and warm string lights, a wooden bookshelf, a gold oval mirror, a cream sofa with pink and floral cushions, a wooden coffee table on a pale patterned rug, an olive-green armchair and, by the entrance, a small round table with a red rose under a glass dome. Behind the sofa, a wooden shelf with a golden bowl of red apples. The entrance door is on the right of the room and it is open: dark green on its inner side, a warm beige hallway behind it. Same place, same light and same clothes in every shot.
+
+THE PRINCE = EXACTLY the man of IMAGE 1 (his face), IMAGE 2 (his costume sheet) and IMAGE 3 (three stills of him in this episode): his exact face and identity; [YOUR LOOK: glasses or not, hair, beard]; real skin. A long dark midnight-navy velvet frock jacket with rich gold floral embroidery down the front edges and on the cuffs, worn open; a loose white linen shirt open at the neck; black belt, slim black trousers. [YOUR BUILD: height and build], natural proportions, head naturally sized. He stands in the open doorway, with the green door and the beige hallway behind him, as in IMAGE 3 and IMAGE 7. He is a smooth charmer who has just been caught lying and is improvising.
+
+THE QUEEN = EXACTLY the blonde woman in the three stills of IMAGE 4: about twenty-five, a soft face, fair skin, very light platinum-blonde wavy hair in one thick loose braid over her shoulder, a small silver tiara, a long pale ice-blue gown covered in tiny shimmering sequins with a square neckline and long sheer sparkling sleeves. She stays seated on the cream sofa, on the left of the room, for the whole scene, holding a pink ribbed ceramic mug, as in IMAGE 4 and IMAGE 6. Dry, calm, ironic; she never raises her voice and never hurries.
+
+THE FRIEND = EXACTLY the young woman with the red headband in the three stills of IMAGE 5: about twenty-three, a slim oval face, very fair porcelain skin, dark brown eyes, bright red lipstick, a sleek glossy jet-black chin-length bob with a centre parting and a thin red satin headband. A royal-blue knitted cardigan with a V opening over a white cotton blouse with a small pointed collar, a wide red waistband and a butter-yellow midi skirt. She stands by the entrance right next to THE PRINCE, on the viewer's left of him, turned toward him, as in IMAGE 7, and she is clearly shorter than him. Sweet and bubbly on the outside, sharp at the end of her lines.
+
+IMAGE 6 shows the whole room and where everyone is. IMAGE 7 shows THE FRIEND and THE PRINCE by the door. Nobody sits down, stands up or changes place.
+
+VOICES: everybody speaks natural, clear LATIN AMERICAN SPANISH (neutral accent). AUDIO 1 is the voice of THE PRINCE, AUDIO 2 is the voice of THE QUEEN, AUDIO 3 is the voice of THE FRIEND: each character speaks with exactly the voice of their audio sample (same timbre, same pitch, same accent), the same voices heard in the rest of the episode. The audio samples are voice references only: never repeat the words of the samples. Each character says ONLY the line written below, once, complete, with nothing added, skipped or repeated. Every word of every line is pronounced clearly and completely in Spanish, at a natural talking pace: nobody rushes, mumbles or swallows syllables.
+
+LIP SYNC: every line is spoken on a shot where the speaker's face is clearly visible; the speaker articulates every syllable with the mouth clearly moving in perfect sync; a voice is never heard while that character's mouth is closed; nobody else moves their lips.
+
+FACES AND HANDS: the three faces stay identical to their stills in every shot, including close-ups; faces never warp or morph; five fingers on every hand; nobody counts with their fingers; the mug keeps its size. Nobody ever looks at the camera.
+
+CAMERA: the same kinds of shots as the rest of the episode, with hard cuts: medium close-up of THE PRINCE in the doorway, medium close-up of THE QUEEN on the sofa with her mug, two-shot of THE FRIEND and THE PRINCE by the green door, and the wide shot of the room. You choose the cuts and the length of each shot; show what each moment describes.
+
+NO TEXT ON SCREEN: no subtitles, no captions, no letters, no logos, no watermarks anywhere in the picture. No other people on screen.
+
+SOUND: the clean dialogue of the scene, the natural sounds of the room, and the warm laughter of a live sitcom studio audience right after each punchline, as in the rest of the episode; the laughter never covers the words. NO MUSIC.
+
+==============================================================================
+PARTE 7 · EL CLON (18 s)
+==============================================================================
+
+=== THIS SCENE (about 18 seconds): THE CLONE ===
+Natural acting with fast comedic timing: lines back to back, no dead air, no long pauses.
+Moment 1 (no words, about one second): the scene starts exactly on the start image: the medium close-up of THE PRINCE in the open doorway, caught, with a frozen forced smile. He swallows. A thin shine of sweat on his forehead.
+Moment 2: THE PRINCE hooks one finger into his shirt collar to loosen it and starts with a long, stalling sound while his eyes jump from THE QUEEN to THE FRIEND; a small nervous laugh. Then the excuse comes to him: his index finger goes up and a relieved, forced smile appears. From there he speeds up and sounds more sure of himself with each thing he lists, almost selling by the end. THE QUEEN watches him over the rim of her mug with one eyebrow raised, not buying a word. THE FRIEND has her arms crossed and her lips pressed. THE PRINCE says: "Ah… ese era mi clon. Con inteligencia artificial. Vende por mí en redes sociales, edita mis videos y hace mi contenido."
+Moment 3: THE FRIEND tilts her head with a sweet smile that does not reach her eyes. The question rises, innocent, like a good little girl. A tiny beat. The second sentence comes lower and slower, and dry on its last two words; on the middle of it she touches her own lips with two fingertips and takes one small step toward him. By the end the smile is gone and she stares up at him. THE PRINCE leans back half a step with a frozen smile. She says the last word as the Spanish word "ía", two syllables. THE FRIEND says: "¿Y también besa por ti? Porque el que me despertó no era ninguna ía." The audience laughs.
+Moment 4 (no words, quick): THE QUEEN, on the sofa, blows on her mug to hide a small smile. She is enjoying this. End the scene there.
+
+==============================================================================
+PARTE 8 · ME DEJASTE EN VISTO (20 s)
+==============================================================================
+
+=== THIS SCENE (about 20 seconds): LEFT ON READ ===
+Natural acting with fast comedic timing: lines back to back, no dead air, no long pauses.
+Moment 1: THE PRINCE dodges the question he was just asked. He does not look at THE FRIEND: he turns toward THE QUEEN on the sofa, looking for a friendlier audience, eyebrows up, both hands open in front of him as if presenting a product. Lively, in a bright salesman's tone, changing the subject, with a proud lift on the last word; quick but with every word fully pronounced. THE FRIEND's mouth falls open: he ignored her. THE QUEEN begins to lower her mug, slowly. THE PRINCE says: "También hace mis anuncios y responde los mensajes solo."
+Moment 2: THE QUEEN, perfectly still, the mug resting on her lap. Cold, slow and quiet. The question comes with fake curiosity and one eyebrow raised. A tiny beat. Then, eyes locked on him without blinking, a half smile with no warmth in it, she says the second sentence word by word and lands on its last two words. THE PRINCE's salesman smile fades. THE QUEEN says: "¿Responde solo? Tú a mí me dejaste en visto tres días." The audience laughs.
+Moment 3: THE PRINCE, very quiet, almost to himself, quick and defeated, with no joke in his voice: he is simply telling the truth. Eyes on the floor, lips pressed into a guilty little smile, shoulders up, one hand rubbing the back of his neck. THE PRINCE says: "Ese sí era yo." The audience laughs.
+Moment 4 (no words, quick, it must be seen): THE FRIEND snaps her head toward THE QUEEN with wide eyes, as if saying 'did you hear that?'. THE QUEEN answers with one single slow nod.
+Moment 5: THE FRIEND turns back to THE PRINCE, chin up, eyes narrowed, firm and dignified, medium volume. The first sentence is said like someone stating a precedent, with her index finger raised. A tiny beat. Then the last two words, dry and final, lower in pitch, with one single shake of her head; she ends with her hands on her hips. THE PRINCE swallows and wipes his forehead with the back of his hand. THE FRIEND says: "A mí ya me engañaron una vez con una manzana. Dos, no." The audience laughs.
+Moment 6 (no words, quick): THE QUEEN lifts her mug slightly toward THE FRIEND, like a small toast. End the scene there.
+
+==============================================================================
+PARTE 9 · LOS MINEROS (20 s)
+==============================================================================
+
+=== THIS SCENE (about 20 seconds): THE MINERS ===
+Natural acting with fast comedic timing: lines back to back, no dead air, no long pauses.
+Moment 1: THE PRINCE forgets he is in trouble and the salesman in him takes over. He straightens up and tugs the lapels of his jacket. A steady, confident presenter's voice, medium-loud, clear and unhurried, with no nervous laugh; he looks at one woman and then the other, eyebrows up, a proud smile, and he stresses the amount of money and the last two words. Every word of this line must be heard perfectly clearly. He says the word "ías" as a Spanish word, two syllables. The two women glance at each other, unimpressed; THE QUEEN rolls her eyes. THE PRINCE says: "Mis clientes venden hasta diez mil dólares extra con estas ías, que hacen el trabajo de cuatro humanos."
+Moment 2: THE FRIEND, smug, light and quick, with a little laugh. The first two words come with amused contempt. She puts a hand on her chest as she talks about herself, with a small proud shimmy of her shoulders, and she stretches the last word, savoring it. THE PRINCE nods, thinking she is on his side. THE FRIEND says: "¿De cuatro? Yo tengo siete, y me trabajan gratis."
+Moment 3: THE QUEEN comes in at once, stepping on THE FRIEND's last word. Dry, calm, never loud. The first two words are flat and final, one eyebrow raised. The next two are said like a plain fact. A tiny beat. Then the ending, slow and low, with a sly sideways half smile, looking at THE FRIEND from the corner of her eye, not at THE PRINCE. As soon as she finishes she takes a sip from her mug without breaking the look. THE PRINCE presses his lips together so as not to laugh. THE QUEEN says: "Gratis no. Son mineros: te quieren taladrar." The audience roars with laughter.
+Moment 4 (no words, two seconds at most, it must be seen): THE FRIEND lets out an offended breath, mouth open, a hand on her chest, and turns her whole body toward THE QUEEN, so that her back is now to THE PRINCE; she puts her hands on her hips. THE PRINCE takes his chance: with his eyes on the two women, he starts tiptoeing backward toward the open door, one hand feeling behind him for the edge of the door. THE QUEEN calmly holds THE FRIEND's stare. End the scene there.
